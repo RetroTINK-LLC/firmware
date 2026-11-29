@@ -37,6 +37,21 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.23 (2026-11-29)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199230.zip)
+CRC-32: `63861F67`  
+SHA-256: `19f11489d5b270b802db5ae6d2cfda839722690a4c8b992e4cc34174e3f7ad9d`
+
+### Changelog:
+- Further refinement of pvm style bezel reflections
+- Recalculated near zone reflection based on calibration shots
+- Added QS bit to EDID
+- Infernal optimizations to reclaim resources consumed over the last few updates
+
+<br/>
+
+
 ## Version 1.99.22 (2026-11-25)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199220.zip)
