@@ -37,6 +37,22 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.24 (2026-12-01)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199240.zip)
+CRC-32: `DB011CD9`  
+SHA-256: `487a6608ae54fc88192430ffc554ef44a7eda80d260763aa6d15dc41417a3561`
+
+### Changelog:
+- Minor adjustments to default centering and trimming between different scaling and filter modes
+- Added simplified composite video and RF noise simulation to 4K CE and 6X CE. It works ONLY with standard definition sources (240p, 288p, 480i, 576i), not 480p, 720p, 1080i, 1080p or PC resolutions. The full composite simulation on the 4K Pro is not affected
+- On the 4K CE and 6X CE, Cycles/Line, Comb Filter and Lock Phase show N/A. This is expected: the simplified simulation has no color carrier, so those settings do not apply
+- Added S-Video mode: in Advanced CRT Effects, under Composite Video, set Encoding to Y/C Separate. It softens luma and chroma separately, without the ringing artifacts or luma/chroma cross talk of composite
+- Note IIR filter (on the Pro) is intended for precision tuning of the video at the native sample rate. The various composite encoding options exist to also add blur but is much more aggressive and coarse, down sampling the image to standard 720 pixel wide encoded video
+
+<br/>
+
+
 ## Version 1.99.23 (2026-11-29)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199230.zip)
