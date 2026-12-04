@@ -37,6 +37,20 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.26 (2026-12-04)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199260.zip)
+CRC-32: `A2A893E8`  
+SHA-256: `bfc78efaefe65081984f0e9640a62cabf9e4dfeeb92906b92f5f3ed78666307c`
+
+### Changelog:
+- Added the Simple composite encoding mode from the 4K CE and 6X CE to the 4K Pro, for composite blur without chroma/luma crosstalk artifacts
+- Encoding now cycles through Off / Y/C Separate / Simple / Full, with Full exclusive to the 4K Pro
+- Automatic spatial dithering to eliminate quantization-induced artifacts on dim objects with Corner Dimming and curved tubes, most visible in HDR modes
+
+<br/>
+
+
 ## Version 1.99.24 (2026-12-01)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199240.zip)
