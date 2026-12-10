@@ -37,6 +37,26 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.28 (2026-12-09)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199280.zip)
+CRC-32: `E4DC4C7F`  
+SHA-256: `d0f49e896bd3800cad16e29058e93b1e7d5bd70d5ef75902f6f57ef428cc8174`
+
+### Changelog:
+- Added Analogue Pocket Dock support: in the HDMI Receiver menu, set A/DAC Enable to NTSC or PAL and the RT4K will present itself as the latest version of the Analogue DAC
+- The RT4K analyzes the Pocket's picture to reverse the interpolation, estimate the core's original resolution and approximate aspect ratio
+- A/DAC Auto-Decimate: Off keeps a high horizontal sample rate, best for CRT effects. On attempts to recover the core's original image
+- Known limitation: the Pocket does not send the core name, so there is no way to load profiles automatically per core. This feature is best suited to generic CRT effects
+- Known limitation: the Pocket rescales its picture for the DAC output, so the console's pixel aspect ratio is approximated, not exact as with a MiSTer over DV1
+- Note: we are well aware that features like automatic profile loading are not possible with the current DAC design. However, RT4K DAC spoofing is not a feature supported by Analogue, so don't expect this to be addressed
+- New mask mode, Spatial Soft (the option after Spatial Redist.): an enhanced Spatial Redistribution that softens the light between the stripes of aperture grille masks. Other masks look the same as Spatial Redistribution
+- Fixed: garbage pixels near the top of the screen in some edge-case modes, such as PAL with Smooth I/P and a curved tube
+- Fixed: with curvature on, interlaced and Fake Interlace sources now line up with the flat picture
+
+<br/>
+
+
 ## Version 1.99.26 (2026-12-04)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199260.zip)
