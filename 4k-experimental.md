@@ -37,6 +37,19 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.29 (2026-12-12)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199290.zip)
+CRC-32: `D017CA27`  
+SHA-256: `2201fee525f3ced9d704b167ba283a7c1b09d221ffde78428260961b7523b2a4`
+
+### Changelog:
+- Decimation changes are now seamless when advanced CRT effects are on
+- Fixed an incorrect decimation factor in some Analogue Pocket modes when returning to the menu
+
+<br/>
+
+
 ## Version 1.99.28 (2026-12-09)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199280.zip)
