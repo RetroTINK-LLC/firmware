@@ -37,6 +37,18 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.30 (2026-12-16)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199300.zip)
+CRC-32: `DA2E080A`  
+SHA-256: `27598f08fdaba9cd871aa45b2a1b9fbfb8ff1d86a010e2cb0801b79f9be0be60`
+
+### Changelog:
+- CRT effects: the bezel now follows the pixel aspect ratio (PAR) of the output modeline, so on modes like 3840x1080 with PAR 2.0 its sides and corners look the same as at 4K
+
+<br/>
+
+
 ## Version 1.99.29 (2026-12-12)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199290.zip)
