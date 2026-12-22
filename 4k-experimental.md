@@ -37,6 +37,22 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.34 (2026-12-22)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199340.zip)
+CRC-32: `43E62E21`  
+SHA-256: `feaf7c9d85bedcebbad2224817040bac9e98b81d1e44e1e40aa535218f415d16`
+
+### Changelog:
+- 4K Pro: xBR returns as Super-xBR in the Processing/Effects menu (Smoothing, Algorithm)
+- Changed the HDMI input hot plug cycling and EDID loading
+- Improved the limit check for custom output modes
+- CRT effects: fixed jagged edges and broken lines on curved tube shapes in some output modes
+- CRT effects: Breathing no longer makes the picture jump sideways in some output modes
+
+<br/>
+
+
 ## Version 1.99.30 (2026-12-16)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199300.zip)
