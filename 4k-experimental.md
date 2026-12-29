@@ -37,6 +37,22 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.37 (2026-12-29)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199370.zip)
+CRC-32: `5CEC33D8`  
+SHA-256: `25affc0c765e41e8e9c3a2923d789ad97df5af9887dfa3cce2d0ff35c468ffa2`
+
+### Changelog:
+- 4K Pro: Added Adaptive D-PLL, a new sync mode for 15 to 24 kHz RGB and component sources. In this mode the FPGA, not the video chip, is responsible for the video clock, sync processing, and line and frame timing
+- To turn it on, open Advanced Settings, then RGB/Component ADC, and set "Assisted Sync" to "Adaptive D-PLL". "Assisted Sync" replaces the "Wide Tolerance" menu item. The choices are Off (standard), Wide Tolerance and Adaptive D-PLL (4K Pro)
+- Use Adaptive D-PLL ONLY when needed, with the most poorly behaved systems. For general use, stay on Off or Wide Tolerance
+- Start with Off. If the signal is bad, try Wide Tolerance. If it is still bad, try Adaptive D-PLL
+- All models: Minor improvements to Wide Tolerance
+
+<br/>
+
+
 ## Version 1.99.34 (2026-12-22)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199340.zip)
