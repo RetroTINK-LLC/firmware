@@ -37,6 +37,22 @@ All custom profiles, CSC files, banner images, input modes, mask overlays and mo
 
 <p style="margin:41px;"></p>
 
+## Version 1.99.39 (2026-12-31)
+
+### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199390.zip)
+CRC-32: `5197CA29`  
+SHA-256: `ab819aac71e3ec45efc53eedd53a2efecb662af4916f896eb4b57e9ee6048f91`
+
+### Changelog:
+- 4K Pro: Super-xBR now works on sources up to 1920 pixels wide, including 1080p at 4K output. Until now it stopped at 1012 pixels. To turn it on, open Processing/Effects and set Smoothing, Algorithm to Super-xBR
+- All models: Color Correction now takes CIE xy coordinates instead of raw XYZ matrix values. The white point can be set with either the White Temp control or its x and y coordinates. Existing CSC files and the picture are not affected: the underlying math is the same
+- All models: Fixed extra black screens when selecting an HDMI input. The output could switch to 50 Hz and back before the picture appeared
+- 4K Pro: Fixed a garbled picture on 240p and 480i sources with the Horizontal Blur "Cut-Off Freq" set near 13.5 MHz
+- 4K Pro: Fixed torn frames at 120 Hz output with Film Mode and "Dejudder 24 Hz" when Sync Lock is set to Gen Lock or Frame Lock
+
+<br/>
+
+
 ## Version 1.99.37 (2026-12-29)
 
 ### [Download](https://cdn.jsdelivr.net/gh/retrotink-llc/firmware@main/RetroTINK-4K/Experimental/rt4k_199370.zip)
